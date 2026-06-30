@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: frank-api-interface
+  mail:
+    host: ${MAIL_HOST:smtp.qq.com}
+    port: ${MAIL_PORT:465}
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          ssl:
+            enable: true
+server:
+  port: ${SERVER_PORT:8090}

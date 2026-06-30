@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: frank-api-interface
+  main:
+    allow-bean-definition-overriding: true
+  mail:
+    host: ${MAIL_HOST:smtp.qq.com}
+    port: ${MAIL_PORT:465}
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          ssl:
+            enable: true
+server:
+  port: ${SERVER_PORT:8090}
+
+dubbo:
+  application:
+    name: ${spring.application.name}
+    qos-enable: false
+  registry:
+    address: nacos://${NACOS_HOST:nacos}:${NACOS_PORT:8848}
+  protocol:
+    name: tri
+    port: -1
